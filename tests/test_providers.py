@@ -19,6 +19,7 @@ MBC_SFM = Channel("MBC 표준FM", "mbc:sfm")
 MBC_CHM = Channel("MBC 채널M", "mbc:chm")
 EBS = Channel("EBS", "https://ebsonair.ebs.co.kr/fmradiofamilypc/x.m3u8")
 ARIRANG = Channel("Arirang Radio", "https://amdlive.akamaized.net/arirang_3ch/x.m3u8")
+YTN = Channel("YTN 라디오", "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8")
 CBS_FM = Channel("CBS 표준FM", "https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8")
 CBS_MUSIC = Channel("CBS 음악FM", "https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8")
 
@@ -34,6 +35,7 @@ class ProviderLookupTest(unittest.TestCase):
         self.assertEqual(provider_for(EBS).name, "ebs")
         self.assertEqual(provider_for(ARIRANG).name, "arirang")
         self.assertEqual(provider_for(CBS_FM).name, "cbs")
+        self.assertEqual(provider_for(YTN).name, "ytn")
         self.assertIsNone(provider_for(Channel("기타", "https://other.example/x.m3u8")))
 
     def test_urls_match_before_refactor(self):
@@ -156,6 +158,38 @@ class CbsTest(unittest.TestCase):
     def test_schedule_other_day_and_missing_day(self):
         self.assertTrue(self.p.parse_schedule(CBS_FM, self.schedule, date(2026, 12, 16)))
         self.assertEqual(self.p.parse_schedule(CBS_FM, self.schedule, date(2026, 12, 20)), [])
+
+
+class YtnTest(unittest.TestCase):
+    p = provider_for(YTN)
+    schedule = fixture("ytn_schedule.html")
+
+    def test_schedule_with_and_without_program_codes(self):
+        got = self.p.parse_schedule(YTN, self.schedule, TUE)
+        self.assertEqual(len(got), 66)
+        self.assertEqual([got[0].start, got[0].title, got[0].code], [0, "YTN24", ""])
+        self.assertEqual([got[1].start, got[1].title, got[1].code], [20, "한밤의 BGM 여행 1부", "0240"])
+        self.assertEqual(got[1].home, "https://radio.ytn.co.kr/program/program_main.php?s_mcd=0240")
+        self.assertEqual([e.start for e in got], sorted(e.start for e in got))
+
+    def test_onair_and_schedule_share_one_request(self):
+        self.assertEqual(self.p.onair_request(YTN, NOW), self.p.schedule_request(YTN, TUE))
+        self.assertTrue(self.p.schedule_request(YTN, TUE).url.endswith("ymd=20261215"))
+
+    def test_onair_keeps_code_for_image_lookup(self):
+        prog = self.p.parse_onair(YTN, self.schedule, datetime(2026, 12, 15, 23, 39))
+        self.assertEqual((prog.title, prog.code), ("톡톡! 뉴스와 상식", "0245"))
+        self.assertEqual(self.p.image_request(prog).url, "https://radio.ytn.co.kr/program/program_main.php?s_mcd=0245")
+
+    def test_onair_without_code_has_no_image_request(self):
+        prog = self.p.parse_onair(YTN, self.schedule, datetime(2026, 12, 15, 0, 5))
+        self.assertEqual((prog.title, prog.code), ("YTN24", ""))
+        self.assertIsNone(self.p.image_request(prog))
+
+    def test_parse_image(self):
+        self.assertEqual(self.p.parse_image(fixture("ytn_program.html")),
+                         "https://imgradio.ytn.co.kr/program_info/pro_img6_0245.jpg")
+        self.assertEqual(self.p.parse_image(fixture("ytn_program_noimg.html")), "")
 
 
 class ArirangTest(unittest.TestCase):

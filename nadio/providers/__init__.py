@@ -8,8 +8,9 @@ from .cbs import CbsProvider
 from .ebs import EbsProvider
 from .kbs import KbsProvider
 from .mbc import MbcProvider
+from .ytn import YtnProvider
 
-PROVIDERS: tuple[Provider, ...] = (KbsProvider(), MbcProvider(), EbsProvider(), ArirangProvider(), CbsProvider())
+PROVIDERS: tuple[Provider, ...] = (KbsProvider(), MbcProvider(), EbsProvider(), ArirangProvider(), CbsProvider(), YtnProvider())
 
 __all__ = ["PARSE_ERRORS", "PROVIDERS", "Provider", "provider_for"]
 

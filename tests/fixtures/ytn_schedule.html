@@ -1,0 +1,885 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko">
+<head>
+<title>YTN 라디오 ::::::: </title>
+<meta http-equiv="content-type" content="text/html;charset=utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta property='og:type' content='website'>
+<meta property='og:locale' content='ko_KR'/>
+<meta property='og:site_name' content='YTN 라디오'/>
+<meta property='og:title' content='YTN 라디오'>
+	<meta property='og:description' content='YTN 라디오 방송국, 94.5 MHz, 뉴스 전문 방송, 프로그램 안내, 편성표 제공'>
+	<meta property='og:image' content='https://imgradio.ytn.co.kr/program_info/meta_default.jpg'/>
+	<meta property='og:url' content='https://radio.ytn.co.kr/schedule/daily.php'>
+<link rel="stylesheet" href="../css/comm_n.css?ver=202502041017" type="text/css" />
+<link rel="stylesheet" href="../css/etc.css?ver=20260316" type="text/css" />
+<script type="text/javascript" src="/_comm/radio.js?v=20210126"></script>
+<script type="text/javascript" src="/_js/jquery-1.8.3.min.js"></script>
+<script type="text/javascript">_L('schedule','L');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"YTN 라디오","url":"https://radio.ytn.co.kr"}
+</script>
+<script type="text/javascript">siteBlock()</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-40174900-1', 'auto');
+  ga('send', 'pageview');
+</script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R3LJ2M44E2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-R3LJ2M44E2');
+</script>
+
+<script type="text/javascript">
+<!--
+//검색 점검여부 확인
+function searchChk()
+{
+	var dt;
+	dt = new Date();
+	var limit = dt.getFullYear() + ("00" + (dt.getMonth() + 1)).slice(-2) + ("00" + dt.getDate()).slice(-2) + ("00" + dt.getHours()).slice(-2)  + ("00" + dt.getMinutes()).slice(-2);
+	if(limit >= '302611261500' && limit < '302611261800'){
+		alert('안정적인 서비스 제공을 위하여 서버 점검이 진행될 예정입니다.\n아래 작업 시간동안 검색 서비스가 제한되오니 이용자 여러분의 많은 양해 바랍니다.\n※ 작업시간: 15:00 ~ 18:00');
+		if(limit >= '302611261500' && limit < '302611261800'){
+			document.web_search.action = '//radio.ytn.co.kr';
+			document.web_search.submit(); 
+		}
+	}else{
+		return chkSearch(this);
+	}
+}
+
+var firstChk = 0;
+var defaultMenuNum = "4";
+
+function programLayerOpen(){
+	document.getElementById("programGnbLayer").style.display = "block";
+	if(document.getElementById("subMenu3")) document.getElementById("subMenu3").style.display = "none";
+}
+function programLayerClose(){
+	if(document.getElementById("programGnbLayer")) document.getElementById("programGnbLayer").style.display = "none";
+}
+function rehearLayerOpen(){
+	document.getElementById("rehearGnbLayer").style.display = "block";
+	if(document.getElementById("subMenu2")) document.getElementById("subMenu2").style.display = "none";
+}
+function rehearLayerClose(){
+	if(document.getElementById("rehearGnbLayer") != undefined) document.getElementById("rehearGnbLayer").style.display = "none";
+}
+function tabColorChange(n){
+	for(var j=1; j<6; j++){
+		if(j==n){ if(document.getElementById("tab"+j)){ document.getElementById("tab"+j).src = "/img/_top/menu0"+j+"_on.gif"; } }
+		else{ if(document.getElementById("tab"+j)) document.getElementById("tab"+j).src = "/img/_top/menu0"+j+"_off.gif"; }
+
+		if(n==3){
+			if(firstChk=="0")
+			{
+				programLayerClose();
+			}
+			else
+			{
+				rehearLayerClose();
+				programLayerOpen();
+
+			}
+		}
+		else if(n==2){
+			if(firstChk=="0")
+			{
+				rehearLayerClose();
+			}
+			else
+			{
+				programLayerClose();
+				rehearLayerOpen();
+
+			}
+		}
+		else
+		{
+			firstChk = 1;
+			programLayerClose();
+			rehearLayerClose();
+		}
+	}
+
+	if(n!=defaultMenuNum && document.getElementById("subMenu"+defaultMenuNum)) document.getElementById("subMenu"+defaultMenuNum).style.display = "none";
+	/*
+	if(n!=defaultMenuNum) document.getElementById("nav3_prolist").style.display = "none";
+	else document.getElementById("nav3_prolist").style.display = "block";
+	*/
+}
+function layerAllClose()
+{
+	programLayerClose();
+	rehearLayerClose();
+	for(var j=1; j<6; j++){
+		if(document.getElementById("tab"+j)) document.getElementById("tab"+j).src = "/img/_top/menu0"+j+"_off.gif";
+	}
+
+	if(document.getElementById("tab"+defaultMenuNum)) document.getElementById("tab"+defaultMenuNum).src = "/img/_top/menu0"+defaultMenuNum+"_on.gif";
+	//if(document.getElementById("subMenu"+defaultMenuNum)) document.getElementById("subMenu"+defaultMenuNum).style.display = "block";
+	if(defaultMenuNum=="3" || defaultMenuNum=="2")
+		if(document.getElementById("subMenu"+defaultMenuNum)) document.getElementById("subMenu"+defaultMenuNum).style.display = "block";
+}
+
+function tabColorChange2(n)
+{
+	if(n==3) programLayerOpen();
+	else if(n==2) rehearLayerOpen();
+	if(document.getElementById("subMenu"+n)) document.getElementById("subMenu"+n).style.display = "none";
+}
+
+function layerDirectOpen(n)
+{
+	if(n==3) programLayerOpen();
+	else if(n==2) rehearLayerOpen();
+	tabColorChange(n);
+}
+function defaultOn(n)
+{
+	tabColorChange(n);
+	firstChk = 1;
+}
+//-->
+</script>
+</head>
+
+<body>
+<!-- wrap -->
+<div id="wrap">
+<!-- top -->
+	<!-- gnb -->
+	<div id="gnb">
+		<ul id="topLink">
+			<li class="a YTN_CSA_login">
+				<ul class="loginMenu">
+					<li><a href="https://www.ytn.co.kr/member2/login.php?r_url=http%3A%2F%2Fradio.ytn.co.kr%2Fschedule%2Fdaily.php" id="loginChk3" target="_top"><img src="/img/_top/login_button.gif" width="42" height="12" alt="로그인" id="loginChk1" /></a></li>
+					<li class=""><img src="/img/_top/login_bar.gif" width="1" height="11" alt=""/></li>
+					<li><a href="https://www.ytn.co.kr/member2/join.php?r_url=http%3A%2F%2Fradio.ytn.co.kr%2Fschedule%2Fdaily.php" id="loginChk4" target="_top"><img src="/img/_top/join_btn.gif" width="60" height="12" alt="회원가입" id="loginChk2" /></a></li>
+				</ul>
+			</li>
+			<script type="text/javascript">
+			<!--
+			if(get_cookie("L_ENC"))
+			{
+				document.getElementById("loginChk1").src = "/img/_top/logout_button.gif";
+				document.getElementById("loginChk2").src = "/img/_top/joinedit_btn.gif";
+				document.getElementById("loginChk3").href = "https://www.ytn.co.kr/member2/logout_exe.php?r_url=http%3A%2F%2Fradio.ytn.co.kr%2Fschedule%2Fdaily.php";
+				document.getElementById("loginChk4").href = "https://www.ytn.co.kr/member2/member_edit.php?r_url=http%3A%2F%2Fradio.ytn.co.kr%2Fschedule%2Fdaily.php";
+			}
+			//-->
+			</script>
+			<li class="b">
+            <ul>
+				<li class="YTN_CSA_outlink1" style="margin-top:8px"><a href="//www.ytn.co.kr" target="_blank">YTN</a></li>
+				<li class="bar"></li>
+                <li class="YTN_CSA_outlink1" style="margin-top:8px"><a href="//science.ytn.co.kr/" target="_blank">YTN 사이언스</a></li>
+                <li class="bar"></li>
+				<li class="YTN_CSA_outlink7" style="margin-top:8px"><a href="//ytn2.ytn.co.kr" target="_blank">YTN2</a></li>
+                <li class="bar"></li>
+                <li class="YTN_CSA_outlink2" style="margin-top:8px"><a href="//ytn.co.kr/replay/channel.php?idx=5" target="_blank">YTN world</a></li>
+                <li class="bar"></li>
+                <!--<li class="YTN_CSA_outlink8" style="margin-top:8px"><a href="//ytn.co.kr/replay/channel.php?idx=6" target="_blank">YTN korean</a></li>
+                <li class="bar"></li>-->
+                <li class="YTN_CSA_outlink4" style="margin-top:8px"><a href="//dmb.ytn.co.kr/" target="_blank">YTN dmb</a></li>
+                <li class="bar"></li>
+                <!--<li class="YTN_CSA_outlink5" style="margin-top:8px"><a href="http://www.ytnplus.co.kr/" target="_blank">YTN plus</a></li>
+                <li class="bar"></li>-->
+                <li class="YTN_CSA_outlink6" style="margin-top:8px"><a href="http://www.seoultower.co.kr/" target="_blank">YTN서울타워</a></li>
+            </ul>
+        </li>
+		</ul>
+
+		<ul id="nav1"  onmouseover="layerAllClose();">
+			<li class="a"><a href="/" target="_top"><img src="/img/_top/new_logo_v2.jpg" width="167" height="31" alt="YTN 라디오" /></a></li>
+			<!--광고728*90-->
+			<!--
+			<li class="c">
+				<script src='https://compass.adop.cc/assets/js/adop/adopJ.js?v=14' ></script>
+				<ins class='adsbyadop' _adop_zon = '6fd2925e-8871-42e8-ab7a-c204ca2f5dfc' _adop_type = 're' style='display:inline-block;width:728px;height:90px;' _page_url=''>
+			</ins>
+			</li> -->
+
+			<li class="c">
+				<!-- /83673359,60115377/ytnradio_Top_v_728_90 -->
+<script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+<script>
+  var googletag = googletag || {};
+  googletag.cmd = googletag.cmd || [];
+</script>
+<div id="ytnradio_Top_v_728_90">
+  <script>
+    googletag.cmd.push(function () {
+    googletag.defineSlot('/83673359,60115377/ytnradio_Top_v_728_90', [728, 90], 'ytnradio_Top_v_728_90').addService(googletag.pubads().set("page_url", "radio.ytn.co.kr"));
+    googletag.enableServices();
+    googletag.display('ytnradio_Top_v_728_90');
+    });
+  </script>
+</div>
+			</li>
+		</ul>
+
+		<ul id="nav2">
+			<li class="a"><a href="javascript:popLive();"><img src="/img/_top/btn_onair.gif" width="120" height="24" alt="onair" /></a></li>
+			<li class="b" onmouseover="tabColorChange(1)" onmouseout="tabColorChange('4')"><a href="/program/daily_interview.php"><img src="/img/_top/menu01_off.gif" width="120" height="43" alt="인터뷰전문보기" id="tab1"/></a></li>
+			<li class="b" onmouseover="tabColorChange(2)" onmouseout="tabColorChange2('2')"><a href="/radio_hear/radio_hear.php"><img src="/img/_top/menu02_off.gif" width="120" height="43" alt="방송다시듣기" id="tab2"/></a></li>
+			<li class="b" onmouseover="tabColorChange(3)" onmouseout="tabColorChange2('3')"><a href="/program/daily.php"><img src="/img/_top/menu03_off.gif" width="120" height="43" alt="프로그램" id="tab3"/></a></li>
+			<li class="b" onmouseover="tabColorChange(4)" onmouseout="layerAllClose()"><a href="/schedule/daily.php"><img src="/img/_top/menu04_off.gif" width="120" height="43" alt="편성표" id="tab4"/></a></li>
+			<li class="b" onmouseover="tabColorChange(5)" onmouseout="tabColorChange('4')"><a href="/community/audience.php"><img src="/img/_top/menu05_off.gif" width="120" height="43" alt="청취자의견" id="tab5"/></a></li>
+			<li class="c"><img src="/img/_top/search_tit.gif" width="44" height="14" alt=""/></a></li>
+
+			<li class="e">
+				<div class="input_area">
+					<form  name="web_search" target="_top" action="/search/search.php" method="get" onsubmit="searchChk();">
+						<fieldset>
+							<input name="q" id="q" class="input_1" maxlength="40"/><input type="image" src="/img/_top/btn_search.gif" alt="검색" />
+						</fieldset>
+				</form>
+				</div>
+			</li>
+		</ul>
+	</div>
+
+		<div id="nav3_prolist">
+		<!--2차메뉴-->
+				<!--<div class="text3_place" id="subMenu4"> <a href="/schedule/daily.php" id="schedule">일일 편성표</a> | <a href="/schedule/weekly.php" id="schedule_week">주간 편성표</a></div>-->
+		
+		<!--방송다시듣기 GNB 레이어-->
+		<div style="display:none" id="rehearGnbLayer" onmouseover="layerDirectOpen(2)" onmouseout="layerAllClose()">
+		<iframe id="gnb_slide" src="/incfile/gnb_program_slide.php" width="980" height="285" frameborder="0" scrolling="no"></iframe>
+		</div>
+		<!--방송다시듣기 GNB 레이어-->
+
+		<!--프로그램 GNB 레이어-->
+		<div style="display:none" id="programGnbLayer" onmouseover="layerDirectOpen(3)" onmouseout="layerAllClose()">
+		<iframe id="gnb_list" src="/incfile/gnb_program_list.php" width="980" height="265" frameborder="0" scrolling="no"></iframe>
+		<img src="/img/_top/bg_top_pro_bottom.gif" width="980" height="18" alt="" style="display:block"/>		
+		</div>
+		<!--//프로그램 GNB 레이어-->
+	</div>
+<!-- //top -->
+
+<!-- 좌측 윙배너 영역 -->
+<div style="position:absolute;top:260px;left:-154px;">
+	<!--<a target="_blank" href="https://www.nonghyup.com" style="display:inline-block;"><img src="../img/etc/bnr_201028.jpg?v1" width="144" height="386" style="vertical-align:top"></a>-->
+</div>
+<!-- //좌측 윙배너 영역 -->
+
+<!-- 우측 윙배너 영역 -->
+<div style="position:absolute;top:260px;right:-154px;g">
+	<!---->
+</div>
+<!-- //우측 윙배너 영역 -->
+
+<script type="text/javascript">
+<!--
+if(document.getElementById("schedule")) document.getElementById("schedule").style.fontWeight = "bold";
+defaultOn("4");
+//-->
+</script>
+<script type="text/javascript">
+<!--
+	function _print(ymd, mode, type)
+	{
+		if(mode=="1") var ref = "down_weekly.php?type="+type;
+        else var ref = "down_daily.php?ymd="+ymd+"&type="+type;
+		window.open(ref, "", "width=745,height=600,scrollbars=1,resizable=1,status=1");
+	}
+//-->
+</script>
+
+<div id="middleZone">
+	<div id="contentZone">
+		<!-- 프로그램 컨텐츠 -->
+		<ul id="titleZone">
+			<li class="left">
+				<img src="../img/title/title_daily_sch.gif" width="196" height="33" alt="일일편성표"/>
+			</li>
+			<li class="right"></li>
+		</ul>
+		 <div id="schedule3">
+			 <div class="left">
+				<a href="/schedule/daily.php?ymd=2026-12-15&amp;p=1"><img src="/img/schedule/btn_schedule_week_back_n.gif" width="40" height="15"  alt="지난주" /></a>
+				<a href="/schedule/daily.php?ymd=2026-12-15&amp;p=1"><img src="/img/schedule/btn_schedule_back.gif" width="11" height="11" alt="이전"/></a>
+			   </div>
+					<div class="center">
+<div class='date' ><a href='/schedule/daily.php?ymd=20261213'>12.13(일)</a></div><div class='date' ><a href='/schedule/daily.php?ymd=20261214'>12.14(월)</a></div><div class='dateon' style='background-color:#5577e2'><a href='/schedule/daily.php?ymd=20261215'>12.15(화)</a></div><div class='date' ><a href='/schedule/daily.php?ymd=20261216'>12.16(수)</a></div><div class='date' ><a href='/schedule/daily.php?ymd=20261217'>12.17(목)</a></div><div class='date' ><a href='/schedule/daily.php?ymd=20261218'>12.18(금)</a></div><div class='date' ><a href='/schedule/daily.php?ymd=20261219'>12.19(토)</a></div>					</div>
+				 <div class="right">
+				<a href="/schedule/daily.php?ymd=2026-12-15&amp;p=2"><img src="/img/schedule/btn_schedule_next.gif" width="11" height="11" alt="다음"/></a>
+				<a href="/schedule/daily.php?ymd=2026-12-15&amp;p=2"><img src="/img/schedule/btn_schedule_week_next_n.gif" width="40" height="15"  alt="다음주" /></a>
+			   </div>
+			
+		 </div>
+		
+		<div style="width:680px;height:22px;margin:0 0 10px 23px;">
+		<div class="today_n" style="float:left;padding-top:5px"><span class="today">2026년 12월 15일 화요일 편성표입니다.</span></div>
+		<div style="float:leftwidth:350px;text-align:right"><a href="javascript:_print('2026-12-15', 0, 1)">
+        <img src="/img/schedule/btn_daily_down.gif" width="110" height="22" style="vertical-align:middle" alt="일간편성표 다운로드" /></a>&nbsp;<a href="javascript:_print('2026-12-15', 0, 2)"><img src="/img/schedule/btn_print.gif" width="65" height="22"  style="vertical-align:middle"  alt="인쇄하기" /></a></div>
+		</div>
+
+
+        		<div id="schedule2">
+
+		<div class="daytime_left">
+			<div class="time_title"><img src="/img/schedule/th_day_n.gif" width="330" height="26" alt="" /></div>
+			<!-- 시간 / 방송타이틀 -->
+
+                        <div class="time_content">
+                <div class="time">00:00 -</div>
+                <div class="name">YTN24 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">00:20 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0240'>한밤의 BGM 여행 1부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">01:00 -</div>
+                <div class="name">YTN24 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">01:20 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0240'>한밤의 BGM 여행 2부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">02:00 -</div>
+                <div class="name">YTN24 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">02:20 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0240'>한밤의 BGM 여행 3부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">03:00 -</div>
+                <div class="name">YTN24 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">03:20 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0240'>한밤의 BGM 여행 4부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">04:00 -</div>
+                <div class="name">뉴스퀘어 4AM </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">04:20 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0240'>한밤의 BGM 여행 5부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">05:00 -</div>
+                <div class="name">뉴스START </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">05:25 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0446'>듀에토의 더 클래식 </a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">05:45 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0459'>이원화 변호사의 사건X파일 </a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">06:00 -</div>
+                <div class="name">뉴스START </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">06:18 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0447'>100년의 소리  : 간호로 지킨 나라</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">06:20 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0489'>굿모닝 경제 매거진 해 봅시다 </a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">06:57 -</div>
+                <div class="name">57분 날씨와 교통 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">07:00 -</div>
+                <div class="name">YTN 뉴스FM 아침 7시 뉴스</div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">07:10 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0214'>장성철의 뉴스명당 1~2부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">07:57 -</div>
+                <div class="name">57분 날씨와 교통 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">08:00 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0214'>장성철의 뉴스명당 3~4부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">08:57 -</div>
+                <div class="name">57분 날씨와 교통 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">09:00 -</div>
+                <div class="name">YTN 뉴스FM 아침 9시 뉴스</div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">09:10 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0206'>조태현의 생생경제 1~2부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">09:57 -</div>
+                <div class="name">57분 날씨와 교통 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">10:00 -</div>
+                <div class="name">뉴스퀘어 10AM </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">10:15 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0463'>조인섭 변호사의 상담소 </a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">10:30 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0433'>슬기로운 라디오생활 1부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">10:57 -</div>
+                <div class="name">57분 날씨와 교통 </div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">11:00 -</div>
+                <div class="name"><a href='/program/program_main.php?s_mcd=0433'>슬기로운 라디오생활 2~3부</a></div>
+				            </div>
+            <div class="hr"></div>
+                        <div class="time_content">
+                <div class="time">11:57 -</div>
+                <div class="name">57분 날씨와 교통 </div>
+				            </div>
+            <div class="hr"></div>
+            		</div>
+
+		<div class="daytime_right">
+			<div class="time_title"><img src="/img/schedule/th_night_n.gif" width="330" height="26" alt="" /></div>
+
+			<!-- 시간 / 방송타이틀 -->
+            			<div class="time_content">
+				<div class="time">12:00 -</div>
+				<div class="name">YTN 뉴스FM 정오뉴스</div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">12:08 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0245'>톡톡! 뉴스와 상식 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">12:10 -</div>
+				<div class="name">뉴스NOW </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">12:55 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0447'>100년의 소리  : 간호로 지킨 나라</a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">12:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">13:00 -</div>
+				<div class="name">뉴스NOW </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">13:40 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0459'>이원화 변호사의 사건X파일 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">13:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">14:00 -</div>
+				<div class="name">뉴스퀘어 2PM </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">14:55 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0245'>톡톡! 뉴스와 상식 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">14:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">15:00 -</div>
+				<div class="name">뉴스퀘어 2PM </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">15:40 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0463'>조인섭 변호사의 상담소 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">15:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">16:00 -</div>
+				<div class="name">뉴스ON </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">16:20 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0342'>굿머니 굿라이프 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">16:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">17:00 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0263'>(돌아온) 이동형의 뉴스 정면승부 1~2부</a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">17:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">18:00 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0263'>(돌아온) 이동형의 뉴스 정면승부 3부</a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">18:30 -</div>
+				<div class="name">YTN 뉴스FM 저녁 뉴스</div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">18:43 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0447'>100년의 소리  : 간호로 지킨 나라</a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">18:45 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0459'>이원화 변호사의 사건X파일 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">18:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">19:00 -</div>
+				<div class="name">뉴스PLUS </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">19:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">20:00 -</div>
+				<div class="name">뉴스퀘어 8PM </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">20:20 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0446'>듀에토의 더 클래식 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">20:40 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0463'>조인섭 변호사의 상담소 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">21:00 -</div>
+				<div class="name">뉴스퀘어 8PM </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">21:20 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0342'>굿머니 굿라이프 </a></div>
+				<img src="../img/schedule/ico_rerun.gif" alt="재방송" class="rerun">			</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">21:57 -</div>
+				<div class="name">57분 날씨와 교통 </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">22:00 -</div>
+				<div class="name">뉴스NIGHT </div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">23:38 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0245'>톡톡! 뉴스와 상식 </a></div>
+							</div>
+			<div class="hr"></div>
+            			<div class="time_content">
+				<div class="time">23:40 -</div>
+				<div class="name"><a href='/program/program_main.php?s_mcd=0446'>듀에토의 더 클래식 </a></div>
+							</div>
+			<div class="hr"></div>
+            		</div>
+    </div>
+    	</div>
+		<!-- right_content-->
+	<div id="rightZone">
+	<!-- 편성표-->
+<div class="right_schedule">
+	<ul class="schedule_title">
+		<li class="sc_title"><img src="/img/comm/schedule_title.gif" width="95" height="17" alt="이시간 편성정보" /></li>
+		<li class="sc_bt"><a href="/schedule/daily.php"><img src="/img/comm/schedule_go.gif" width="67" height="17" alt="편성표보기" /></a></li>
+	</ul>
+	<ul class="schedule_list">
+	<li><span class="time" id="sTime1"></span> <span class="title" id="sTitle1"></span></li>
+<li><span class="time" id="sTime2"></span> <span class="title" id="sTitle2"></span></li>
+<li><span class="time_onair" id="sTime3"></span> <span class="title_onair" id="sTitle3"></span></li>
+<li><span class="time" id="sTime4"></span> <span class="title" id="sTitle4"></span></li>
+<li><span class="time" id="sTime5"></span> <span class="title" id="sTitle5"></span></li>
+
+<script type="text/javascript" src="/_js/ajax.js"></script>
+<script type="text/javascript">
+
+showSchedule();
+var timer = setInterval("showSchedule()",60000);
+
+//편성표 출력
+function showSchedule(){
+	var param = new Array();
+	var ajax = new AJAX("POST");
+	param.tcd1 = "";
+	var xml = ajax.requestURL("/incfile/nowSchedule.xml", param, loadSchedule);
+}
+
+//편성표 로드
+function loadSchedule(xml){
+	var doc = xml.responseXML;
+	if(doc == null) ajax_error;
+
+	var schedule = doc.getElementsByTagName("schedule");
+    var time = doc.getElementsByTagName("time");
+	var title = doc.getElementsByTagName("title");
+
+	for(i=0;i<schedule.length;i++){
+		document.getElementById("sTime"+(i+1)).innerText = time[i].firstChild.nodeValue;
+		document.getElementById("sTitle"+(i+1)).innerText = title[i].firstChild.nodeValue;
+    }
+}
+</script>	</ul>
+</div>
+<!-- //편성표-->
+<!--ad:25-5-30 -->
+<div class="inc_box" style="text-align:center;">
+<a href="https://adapi.feeldmc.com/ad/p/in/v1_0/clk?slotid=slt_kbfgbank_811&adgroupid=agr_guidda_20261201_1&adid=adc_guidda_20261201_1" target="_blank"><img src="/img/etc/bnr_sub_261208.gif" width="238" height="55" alt="KB금융그룹"></a>
+</div>
+<!--//ad:24-5-30 -->
+
+<!-- Begin Dable 우_리스트5_EMPTY / For inquiries, visit http://dable.io -->
+<div id="dablewidget_3o598koj" data-widget_id="3o598koj">
+	<script>dable('renderWidget', 'dablewidget_3o598koj');</script>
+</div>
+<!-- End 우_리스트5_EMPTY / For inquiries, visit http://dable.io -->
+
+<!-- ytn -->
+<div class="inc_box">
+	<div class="ConTitle">
+		<h2><img src="/img/comm/new_logo_ytn2.gif" width="62" height="13" alt="YTN" style="margin:5px 0 0 13px"/></h2>
+	</div>
+	<div class="Conarea">
+				<dl>
+			<dt><a href="https://www.ytn.co.kr/_hd/hd_live.html" target="_blank"><img src="/img/main/ytn_live_thumb.jpg" width="88" height="49" alt="[LIVE] 대한민국 24시간 뉴스채널 YTN"/></a></dt>
+			<dd><a href="https://www.ytn.co.kr/_hd/hd_live.html" target="_blank">[LIVE] 대한민국 24시간 뉴스채널 YTN</a></dd>
+		</dl>
+		<ul>
+						<li><a href="https://www.ytn.co.kr/_ln/0103_202612151449472717" target="_blank">[속보] 법원, '뇌물 혐의' 문재인 ...</a></li>
+						<li><a href="https://www.ytn.co.kr/_ln/0108_202612151639098780" target="_blank">[날씨] 내일부터 전국 비·눈...강...</a></li>
+						<li><a href="https://www.ytn.co.kr/_ln/0115_202612151821049236" target="_blank">[속보] 조희대 탄핵 규탄 영남대총...</a></li>
+						<li><a href="https://www.ytn.co.kr/_ln/0103_202612151652480544" target="_blank">[속보] 법무부, '진술 회유' 의혹 ...</a></li>
+						<li><a href="https://www.ytn.co.kr/_ln/0103_202612150950250960" target="_blank">"걸어서 배달해"...'갑질' 청담 아...</a></li>
+					</ul>
+	</div>
+</div>
+<!-- // ytn -->
+
+<!--ad200 -->
+<div class="inc_box" style="text-align:center;">
+<!-- /21706222089/ytn-radio_p_rightSideM_01_200x200-146 -->
+		<div id="ytn-radio_p_rightSideM_01_200x200-146">
+			<!-- /83673359,60115377/ytnradio_rightMiddle_v_200_200 -->
+<script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+<script>
+  var googletag = googletag || {};
+  googletag.cmd = googletag.cmd || [];
+</script>
+<div id="ytnradio_rightMiddle_v_200_200">
+  <script>
+    googletag.cmd.push(function () {
+    googletag.defineSlot('/83673359,60115377/ytnradio_rightMiddle_v_200_200', [200, 200], 'ytnradio_rightMiddle_v_200_200').addService(googletag.pubads().set("page_url", "radio.ytn.co.kr"));
+    googletag.enableServices();
+    googletag.display('ytnradio_rightMiddle_v_200_200');
+    });
+  </script>
+</div>
+		</div>
+</div>
+<!-- //ad200 -->
+
+<!-- icon_box -->
+<div class="inc_box">
+	<div class="ConTitle">
+		<h2><img src="/img/comm/logo_app.gif" width="181" height="14" alt="YTN" style="margin:5px 0 0 13px"/></h2>
+	</div>
+	<div class="Conarea">
+		<img src="/img/comm/inc_iconlink.gif" width="238px" height="107px" usemap="#inc_iconlink.gif"/>
+		<map name="inc_iconlink.gif">
+		<area shape=rect coords="12,2,75,97" href="/service/mobile_info.php" >
+		<area shape=rect coords="90,2,153,97" href="/radio_hear/radio_hear.php" >
+		<area shape=rect coords="168,2,231,97" href="/service/app_info.php" alt="앱소개">
+		</map>
+	</div>
+</div>
+<!-- //icon_box -->
+
+<!-- 다시듣기 -->
+<div class="inc_box">
+	<div class="ConTitle">
+		<h2><img src="/img/comm/logo_program.gif" width="105" height="13" alt="YTN" style="margin:5px 0 0 13px"/></h2>
+	</div>
+	<div class="Conarea">
+		<ul>
+						<li><a href="/program/?s_mcd=0489&s_hcd=97">굿모닝 경제 매거진 해 봅시다</a></li>
+						<li><a href="/program/?s_mcd=0214&s_hcd=97">장성철의 뉴스명당</a></li>
+						<li><a href="/program/?s_mcd=0206&s_hcd=97">조태현의 생생경제</a></li>
+						<li><a href="/program/?s_mcd=0433&s_hcd=97">슬기로운 라디오생활</a></li>
+						<li><a href="/program/?s_mcd=0263&s_hcd=97">(돌아온) 이동형의 뉴스 정면승부</a></li>
+						<li><a href="/program/?s_mcd=0459&s_hcd=97">이원화 변호사의 사건X파일</a></li>
+						<li><a href="/program/?s_mcd=0245&s_hcd=97">톡톡! 뉴스와 상식</a></li>
+						<li><a href="/program/?s_mcd=0463&s_hcd=97">조인섭 변호사의 상담소</a></li>
+						<li><a href="/program/?s_mcd=0402&s_hcd=97">주말 듀에토의 더 클래식</a></li>
+						<li><a href="/program/?s_mcd=0211&s_hcd=97">열린라디오 YTN</a></li>
+					</ul>
+	</div>
+</div>
+<!-- // 다시듣기 -->
+
+<script type="text/javascript">
+var t;
+function tabChange(n){
+	if(n==1){
+		t=2;
+	}else{
+		t=1;
+	}
+	document.getElementById("Ttab"+t).className = "many_off";
+	document.getElementById("Ctab"+t).style.display = "none";
+	document.getElementById("Ttab"+n).className = "many_on";
+	document.getElementById("Ctab"+n).style.display = "block";
+}
+</script>		
+	</div>
+	<!-- //right_content-->
+
+</div>
+<div id="footer">
+    <ul id="ftFirst" style="width:878px">
+        <li><img src="/img/comm/footer_arrow_n.gif" width="11" height="11" alt=""/>
+		<a href="/company/cscenter.php">YTN 라디오 소개</a> |
+		<a href="/community/notice.php">공지사항</a> |
+        <a href="/company/ad_info.php">방송광고문의</a> |
+        <a href="/service/privacy.php">개인정보처리방침</a> |
+		<a href="/service/youth_Protection_policy.php">청소년보호정책</a> |
+		<a href="/service/policy.php">기사배열 기본방침</a> |
+		<a href="/service/complain.php">고충처리인</a> |
+		 <a href="https://harassment.ytn.co.kr/" target="_blank">성폭력 신고센터</a> |
+		<a href="/service/contract.php">이용약관</a> |
+		<a href="/company/ytnradio.php?nn=5">편성규약</a>
+	</ul>
+
+    <div id="ftSecond">
+        <ul>
+            <li class="ftFont10">Family 사이트 ▶</li>
+            <li><a href="https://www.ytn.co.kr/"target="_blank">YTN</a><span class="ftBar">|</span></li>
+            <li><a href="https://science.ytn.co.kr/"target="_blank">YTN 사이언스</a><span class="ftBar">|</span></li>
+            <li><a href="https://ytn2.ytn.co.kr"target="_blank">YTN2</a><span class="ftBar">|</span></li>
+			<li><a href="https://dmb.ytn.co.kr"target="_blank">YTN dmb</a><span class="ftBar">|</span></li>
+            <li><a href="https://www.seoultower.co.kr/" target="_blank">YTN서울타워</a><span class="ftBar"></span></li>
+        </ul>
+    </div>
+
+	<div class="footer_text" style="text-align:center;letter-spacing:-1px;line-height:16px">
+		<p style="font-size:11px; color:#777; ">
+		<br>㈜와이티엔 서울특별시 마포구 상암산로76(상암동) l 상호: YTN 라디오 l 등록번호: 서울, 자60085 l 등록일자: 2022.06.03 l 발행일자: 2009.09.07 <br>
+		대표전화: 02-398-8000 l 대표자: 김종균 l 편성책임자: 김우성 l 기사배열책임자 · 청소년보호책임자 : 김상익 
+		</p>
+	</div>
+
+    <div id="ftThird">
+        <dl>
+            <dt><a href="/"><img src="/img/comm/new_footer_radio_logo.gif?3" width="113" height="18" alt="YTN 라디오" /></a></dt>
+            <dd style="font:11px dotum;color:#666666;">Copyright (c) YTN RADIO. All rights reserved.</dd>
+            <dd style="font:11px dotum;color:#666666;">무단 전재, 재배포 및 AI 데이터 활용 금지</dd>
+        </dl>
+    </div>
+</div>
+
+
+
+
+</div>
+</div>
+
+
+</body>
+</html>
