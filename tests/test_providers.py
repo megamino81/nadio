@@ -19,6 +19,8 @@ MBC_SFM = Channel("MBC 표준FM", "mbc:sfm")
 MBC_CHM = Channel("MBC 채널M", "mbc:chm")
 EBS = Channel("EBS", "https://ebsonair.ebs.co.kr/fmradiofamilypc/x.m3u8")
 ARIRANG = Channel("Arirang Radio", "https://amdlive.akamaized.net/arirang_3ch/x.m3u8")
+CBS_FM = Channel("CBS 표준FM", "https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8")
+CBS_MUSIC = Channel("CBS 음악FM", "https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8")
 
 
 def entries(provider, ch, body, day=TUE):
@@ -31,6 +33,7 @@ class ProviderLookupTest(unittest.TestCase):
         self.assertEqual(provider_for(MBC_SFM).name, "mbc")
         self.assertEqual(provider_for(EBS).name, "ebs")
         self.assertEqual(provider_for(ARIRANG).name, "arirang")
+        self.assertEqual(provider_for(CBS_FM).name, "cbs")
         self.assertIsNone(provider_for(Channel("기타", "https://other.example/x.m3u8")))
 
     def test_urls_match_before_refactor(self):
@@ -116,6 +119,43 @@ class EbsTest(unittest.TestCase):
 
     def test_schedule_skips_off_air_and_fixes_protocol_relative_home(self):
         self.assertEqual(entries(self.p, EBS, fixture("ebs_schedule.html")), G["ebs_schedule"])
+
+
+class CbsTest(unittest.TestCase):
+    p = provider_for(CBS_FM)
+    onair = fixture("cbs_onair.json")
+    schedule = fixture("cbs_schedule.html")
+
+    def test_onair_per_channel_with_absolute_image(self):
+        fm = self.p.parse_onair(CBS_FM, self.onair, NOW)
+        music = self.p.parse_onair(CBS_MUSIC, self.onair, NOW)
+        self.assertEqual(fm.title, "송인찬의 어떤가요")
+        self.assertEqual(music.title, "한동준의 FM POPS")
+        self.assertTrue(fm.image_url.startswith("https://www.cbs.co.kr/data/cbs/"))
+
+    def test_onair_rerun_without_program_info_has_no_image(self):
+        prog = self.p.parse_onair(CBS_FM, self.onair, datetime(2026, 12, 15, 1, 0))
+        self.assertEqual((prog.title, prog.image_url), ("최정원의 당신을 향한 노래 (재)", ""))
+
+    def test_onair_boundary_belongs_to_next_program(self):
+        prog = self.p.parse_onair(CBS_FM, self.onair, datetime(2026, 12, 15, 14, 5))
+        self.assertEqual(prog.title, "송인찬의 어떤가요")
+
+    def test_schedule_requests_per_channel_and_day(self):
+        self.assertEqual(self.p.schedule_request(CBS_FM, TUE).url, "https://www.cbs.co.kr/schedule?type=fm&date=20261215")
+        self.assertEqual(self.p.schedule_request(CBS_MUSIC, TUE).url, "https://www.cbs.co.kr/schedule?type=musicfm&date=20261215")
+
+    def test_schedule_picks_requested_day_sorted_with_absolute_links(self):
+        got = self.p.parse_schedule(CBS_FM, self.schedule, TUE)
+        self.assertEqual(len(got), 38)
+        self.assertEqual([got[0].start, got[0].title, got[0].home], [0, "최정원의 당신을 향한 노래 (재)", ""])
+        self.assertEqual([got[3].start, got[3].title, got[3].home],
+                         [240, "새아침입니다", "https://www.cbs.co.kr/program/home/cbs_P000225"])
+        self.assertEqual([e.start for e in got], sorted(e.start for e in got))
+
+    def test_schedule_other_day_and_missing_day(self):
+        self.assertTrue(self.p.parse_schedule(CBS_FM, self.schedule, date(2026, 12, 16)))
+        self.assertEqual(self.p.parse_schedule(CBS_FM, self.schedule, date(2026, 12, 20)), [])
 
 
 class ArirangTest(unittest.TestCase):

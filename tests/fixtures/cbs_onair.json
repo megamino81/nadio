@@ -1,0 +1,699 @@
+{
+ "fm": [
+  {
+   "startTime": "00:00",
+   "endTime": "01:55",
+   "name": "최정원의 당신을 향한 노래 (재)",
+   "id": "",
+   "program": null
+  },
+  {
+   "startTime": "01:55",
+   "endTime": "02:00",
+   "name": "찬송의 향기 (재)",
+   "id": "",
+   "program": null
+  },
+  {
+   "startTime": "02:00",
+   "endTime": "04:00",
+   "name": "찬양하라 내 영혼아 (재)",
+   "id": "",
+   "program": null
+  },
+  {
+   "startTime": "04:00",
+   "endTime": "04:55",
+   "name": "새아침입니다",
+   "id": "cbs_P000225",
+   "program": {
+    "id": "cbs_P000225",
+    "name": "새아침입니다",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16915584772797.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16915586483405.png"
+    }
+   }
+  },
+  {
+   "startTime": "04:55",
+   "endTime": "05:00",
+   "name": "교계뉴스",
+   "id": "cbs_P000247",
+   "program": {
+    "id": "cbs_P000247",
+    "name": "교계뉴스",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "05:00",
+   "endTime": "05:30",
+   "name": "날마다 주님과 함께",
+   "id": "cbs_P000239",
+   "program": {
+    "id": "cbs_P000239",
+    "name": "날마다 주님과 함께",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16899249072745.jpg",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16899249215186.jpg"
+    }
+   }
+  },
+  {
+   "startTime": "05:30",
+   "endTime": "05:55",
+   "name": "성서강해",
+   "id": "cbs_P000238",
+   "program": {
+    "id": "cbs_P000238",
+    "name": "성서강해",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16907924296569.jpg",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16907924320924.jpg"
+    }
+   }
+  },
+  {
+   "startTime": "05:55",
+   "endTime": "06:00",
+   "name": "크리스천 칼럼",
+   "id": "cbs_P000240",
+   "program": {
+    "id": "cbs_P000240",
+    "name": "크리스천 칼럼",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16907927065782.jpg",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16907927086921.jpg"
+    }
+   }
+  },
+  {
+   "startTime": "06:00",
+   "endTime": "07:00",
+   "name": "정민아의 Amazing Grace",
+   "id": "cbs_P000010",
+   "program": {
+    "id": "cbs_P000010",
+    "name": "정민아의 Amazing Grace",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16843139081839.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16843139208161.png"
+    }
+   }
+  },
+  {
+   "startTime": "07:00",
+   "endTime": "09:00",
+   "name": "박성태의 뉴스쇼",
+   "id": "cbs_P000246",
+   "program": {
+    "id": "cbs_P000246",
+    "name": "박성태의 뉴스쇼",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000246/cbs17673396794693.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000246/cbs176733968819.png"
+    }
+   }
+  },
+  {
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "name": "그대 창가에 알렉스입니다",
+   "id": "cbs_P000267",
+   "program": {
+    "id": "cbs_P000267",
+    "name": "그대 창가에 알렉스입니다",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16854278990376.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16854279125336.png"
+    }
+   }
+  },
+  {
+   "startTime": "10:00",
+   "endTime": "10:05",
+   "name": "CBS 뉴스",
+   "id": "cbs_P000252",
+   "program": {
+    "id": "cbs_P000252",
+    "name": "CBS 뉴스",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "10:05",
+   "endTime": "11:00",
+   "name": "그대 창가에 알렉스입니다",
+   "id": "cbs_P000267",
+   "program": {
+    "id": "cbs_P000267",
+    "name": "그대 창가에 알렉스입니다",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16854278990376.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16854279125336.png"
+    }
+   }
+  },
+  {
+   "startTime": "11:00",
+   "endTime": "11:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "11:05",
+   "endTime": "12:00",
+   "name": "백원경의 랄랄라",
+   "id": "cbs_P000256",
+   "program": {
+    "id": "cbs_P000256",
+    "name": "백원경의 랄랄라",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000256/cbs17818604106889.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000256/cbs178186041617.png"
+    }
+   }
+  },
+  {
+   "startTime": "12:00",
+   "endTime": "12:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "12:05",
+   "endTime": "13:00",
+   "name": "유지수의 해피송",
+   "id": "cbs_P000257",
+   "program": {
+    "id": "cbs_P000257",
+    "name": "유지수의 해피송",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16855122380226.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16855122485623.png"
+    }
+   }
+  },
+  {
+   "startTime": "13:00",
+   "endTime": "13:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "13:05",
+   "endTime": "14:00",
+   "name": "유지수의 해피송",
+   "id": "cbs_P000257",
+   "program": {
+    "id": "cbs_P000257",
+    "name": "유지수의 해피송",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16855122380226.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16855122485623.png"
+    }
+   }
+  },
+  {
+   "startTime": "14:00",
+   "endTime": "14:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "14:05",
+   "endTime": "15:00",
+   "name": "송인찬의 어떤가요",
+   "id": "cbs_P000268",
+   "program": {
+    "id": "cbs_P000268",
+    "name": "송인찬의 어떤가요",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000268/cbs17851114355935.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000268/cbs17851114437299.png"
+    }
+   }
+  },
+  {
+   "startTime": "15:00",
+   "endTime": "15:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "15:05",
+   "endTime": "16:00",
+   "name": "송인찬의 어떤가요",
+   "id": "cbs_P000268",
+   "program": {
+    "id": "cbs_P000268",
+    "name": "송인찬의 어떤가요",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000268/cbs17851114355935.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000268/cbs17851114437299.png"
+    }
+   }
+  },
+  {
+   "startTime": "16:00",
+   "endTime": "16:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "16:05",
+   "endTime": "17:00",
+   "name": "하효진의 라이키팝",
+   "id": "cbs_P000554",
+   "program": {
+    "id": "cbs_P000554",
+    "name": "하효진의 라이키팝",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000554/cbs17512439281904.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000554/cbs17512439490403.png"
+    }
+   }
+  },
+  {
+   "startTime": "17:00",
+   "endTime": "17:30",
+   "name": "CBS 경제연구실",
+   "id": "cbs_P000584",
+   "program": {
+    "id": "cbs_P000584",
+    "name": "CBS 경제연구실",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000584/cbs17684511665318.png",
+     "radioProfil": "/data/cbs/upload/save/program//cbs17610994714286.png"
+    }
+   }
+  },
+  {
+   "startTime": "17:30",
+   "endTime": "18:00",
+   "name": "CBS 뉴스룸",
+   "id": "cbs_P000232",
+   "program": {
+    "id": "cbs_P000232",
+    "name": "CBS 뉴스룸",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000232/cbs17814486789643.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000232/cbs17814486849764.png"
+    }
+   }
+  },
+  {
+   "startTime": "18:00",
+   "endTime": "19:30",
+   "name": "박재홍의 한판승부",
+   "id": "cbs_P000269",
+   "program": {
+    "id": "cbs_P000269",
+    "name": "박재홍의 한판승부",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000269/cbs17086740439138.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16838698556161.png"
+    }
+   }
+  },
+  {
+   "startTime": "19:30",
+   "endTime": "20:00",
+   "name": "이강민의 잡다한 지식사전",
+   "id": "cbs_P000271",
+   "program": {
+    "id": "cbs_P000271",
+    "name": "이강민의 잡다한 지식사전",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs1685948864406.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16859488666338.png"
+    }
+   }
+  },
+  {
+   "startTime": "20:00",
+   "endTime": "20:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "20:05",
+   "endTime": "21:00",
+   "name": "라디오 세바시",
+   "id": "cbs_P000274",
+   "program": {
+    "id": "cbs_P000274",
+    "name": "라디오 세바시",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16856735803755.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16856735842745.png"
+    }
+   }
+  },
+  {
+   "startTime": "21:00",
+   "endTime": "21:05",
+   "name": "CBS news",
+   "id": "cbs_P000235",
+   "program": {
+    "id": "cbs_P000235",
+    "name": "CBS news",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "21:05",
+   "endTime": "21:29",
+   "name": "새롭게 하소서 (라디오)",
+   "id": "cbs_P000248",
+   "program": {
+    "id": "cbs_P000248",
+    "name": "새롭게 하소서 (라디오)",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16859294015278.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16859294032811.png"
+    }
+   }
+  },
+  {
+   "startTime": "21:29",
+   "endTime": "21:35",
+   "name": "5분 메시지",
+   "id": "cbs_P000241",
+   "program": {
+    "id": "cbs_P000241",
+    "name": "5분 메시지",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16907956068987.jpg",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16907956086036.jpg"
+    }
+   }
+  },
+  {
+   "startTime": "21:35",
+   "endTime": "22:00",
+   "name": "라디오강단",
+   "id": "cbs_P000242",
+   "program": {
+    "id": "cbs_P000242",
+    "name": "라디오강단",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs1690795506516.jpg",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16907955086217.jpg"
+    }
+   }
+  },
+  {
+   "startTime": "22:00",
+   "endTime": "23:00",
+   "name": "김은영의 CCM CAMP",
+   "id": "cbs_P000243",
+   "program": {
+    "id": "cbs_P000243",
+    "name": "김은영의 CCM CAMP",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000243/cbs17814904853817.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000243/cbs17814904902373.png"
+    }
+   }
+  },
+  {
+   "startTime": "23:00",
+   "endTime": "23:05",
+   "name": "교계뉴스",
+   "id": "cbs_P000227",
+   "program": {
+    "id": "cbs_P000227",
+    "name": "교계뉴스",
+    "image": {
+     "vod": "",
+     "radioProfil": ""
+    }
+   }
+  },
+  {
+   "startTime": "23:05",
+   "endTime": "23:59",
+   "name": "김은영의 CCM CAMP",
+   "id": "cbs_P000243",
+   "program": {
+    "id": "cbs_P000243",
+    "name": "김은영의 CCM CAMP",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000243/cbs17814904853817.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000243/cbs17814904902373.png"
+    }
+   }
+  }
+ ],
+ "musicfm": [
+  {
+   "startTime": "00:00",
+   "endTime": "01:00",
+   "name": "한밤의 음반가게",
+   "id": "cbs_P000635",
+   "program": {
+    "id": "cbs_P000635",
+    "name": "한밤의 음반가게",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000635/cbs17811765801196.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000635/cbs17811766203147.png"
+    }
+   }
+  },
+  {
+   "startTime": "01:00",
+   "endTime": "02:00",
+   "name": "최강희의 영화음악 (재)",
+   "id": "",
+   "program": null
+  },
+  {
+   "startTime": "02:00",
+   "endTime": "04:00",
+   "name": "김정원의 아름다운 당신에게 (재)",
+   "id": "",
+   "program": null
+  },
+  {
+   "startTime": "04:00",
+   "endTime": "06:00",
+   "name": " 이명희의 내가 매일 기쁘게",
+   "id": "cbs_P000222",
+   "program": {
+    "id": "cbs_P000222",
+    "name": "이명희의 내가 매일 기쁘게",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000222/cbs17122939613369.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000222/cbs1700200624731.png"
+    }
+   }
+  },
+  {
+   "startTime": "06:00",
+   "endTime": "07:00",
+   "name": "정민아의 Amazing Grace",
+   "id": "cbs_P000010",
+   "program": {
+    "id": "cbs_P000010",
+    "name": "정민아의 Amazing Grace",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16843139081839.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16843139208161.png"
+    }
+   }
+  },
+  {
+   "startTime": "07:00",
+   "endTime": "09:00",
+   "name": "김윤주의 그대와 여는 아침",
+   "id": "cbs_P000218",
+   "program": {
+    "id": "cbs_P000218",
+    "name": "김윤주의 그대와 여는 아침",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000218/cbs17814395879433.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000218/cbs17814396115113.png"
+    }
+   }
+  },
+  {
+   "startTime": "09:00",
+   "endTime": "11:00",
+   "name": "김정원의 아름다운 당신에게",
+   "id": "cbs_P000216",
+   "program": {
+    "id": "cbs_P000216",
+    "name": "김정원의 아름다운 당신에게",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000216/cbs17116066547215.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16842163669536.png"
+    }
+   }
+  },
+  {
+   "startTime": "11:00",
+   "endTime": "12:00",
+   "name": "최강희의 영화음악",
+   "id": "cbs_P000217",
+   "program": {
+    "id": "cbs_P000217",
+    "name": "최강희의 영화음악",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000217/cbs17086535061351.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000217/cbs17086535187543.png"
+    }
+   }
+  },
+  {
+   "startTime": "12:00",
+   "endTime": "14:00",
+   "name": "이수영의 12시에 만납시다",
+   "id": "cbs_P000004",
+   "program": {
+    "id": "cbs_P000004",
+    "name": "이수영의 12시에 만납시다",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16855979593673.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16855979621263.png"
+    }
+   }
+  },
+  {
+   "startTime": "14:00",
+   "endTime": "16:00",
+   "name": "한동준의 FM POPS",
+   "id": "cbs_P000219",
+   "program": {
+    "id": "cbs_P000219",
+    "name": "한동준의 FM POPS",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000219/cbs17364914695645.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000219/cbs17364916499247.png"
+    }
+   }
+  },
+  {
+   "startTime": "16:00",
+   "endTime": "18:00",
+   "name": "박승화의 가요속으로",
+   "id": "cbs_P000223",
+   "program": {
+    "id": "cbs_P000223",
+    "name": "박승화의 가요속으로",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000223/cbs17122812721992.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16933748405598.png"
+    }
+   }
+  },
+  {
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "name": "김용신의 저녁스케치",
+   "id": "cbs_P000220",
+   "program": {
+    "id": "cbs_P000220",
+    "name": "김용신의 저녁스케치",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs_P000220/cbs17818308504042.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs_P000220/cbs17818431817826.png"
+    }
+   }
+  },
+  {
+   "startTime": "20:00",
+   "endTime": "22:00",
+   "name": "김현주의 행복한 동행",
+   "id": "cbs_P000011",
+   "program": {
+    "id": "cbs_P000011",
+    "name": "김현주의 행복한 동행",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16862123791361.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16862123809247.png"
+    }
+   }
+  },
+  {
+   "startTime": "22:00",
+   "endTime": "23:59",
+   "name": "허윤희의 꿈과 음악사이에",
+   "id": "cbs_P000221",
+   "program": {
+    "id": "cbs_P000221",
+    "name": "허윤희의 꿈과 음악사이에",
+    "image": {
+     "vod": "/data/cbs/upload/save/program/cbs16922591661092.png",
+     "radioProfil": "/data/cbs/upload/save/program/cbs16922593267248.jpg"
+    }
+   }
+  }
+ ]
+}

@@ -16,6 +16,10 @@ MBC 표준FM
 mbc:sfm
 MBC FM4U
 mbc:mfm
+CBS 표준FM
+https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8
+CBS 음악FM
+https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8
 Arirang Radio
 # 영상 스트림이라 오디오만 쓰도록 가장 낮은 화질(656kbps) 청크리스트 사용. 안 되면 아래 마스터 플레이리스트로 교체:
 # https://amdlive-ch01-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8

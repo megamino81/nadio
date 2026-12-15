@@ -4,11 +4,12 @@ from __future__ import annotations
 from ..models import Channel
 from .arirang import ArirangProvider
 from .base import PARSE_ERRORS, Provider
+from .cbs import CbsProvider
 from .ebs import EbsProvider
 from .kbs import KbsProvider
 from .mbc import MbcProvider
 
-PROVIDERS: tuple[Provider, ...] = (KbsProvider(), MbcProvider(), EbsProvider(), ArirangProvider())
+PROVIDERS: tuple[Provider, ...] = (KbsProvider(), MbcProvider(), EbsProvider(), ArirangProvider(), CbsProvider())
 
 __all__ = ["PARSE_ERRORS", "PROVIDERS", "Provider", "provider_for"]
 
