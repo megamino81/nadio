@@ -56,3 +56,7 @@ tests/             파서(골든) / 서비스 / UI / 트레이 테스트
 ```
 
 새 방송사는 `providers/base.py` 의 `Provider` 를 구현하고 `providers/__init__.py` 에 등록한다.
+
+## Screenshot
+![alt text](assets/image.png)
+![alt text](assets/image2.png)
