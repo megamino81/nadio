@@ -1,11 +1,12 @@
-"""URLs.txt 와 즐겨찾기 파일의 읽기/쓰기."""
+"""URLs.txt, 즐겨찾기, 창 위치 파일의 읽기/쓰기."""
 from __future__ import annotations
 
+import base64
 import json
 import re
 from pathlib import Path
 
-from .config import FAV_FILE, URLS_FILE
+from .config import FAV_FILE, URLS_FILE, WINDOW_FILE
 from .models import Channel
 
 # 스트림 줄: 'https://...' 또는 'kbs:21' 같은 '지정자:값' (공백 없음). 그 외 줄은 채널 이름.
@@ -55,3 +56,22 @@ class FavoritesStore:
         self.names.symmetric_difference_update({name})
         self.path.write_text(json.dumps(sorted(self.names), ensure_ascii=False), encoding="utf-8")
         return name in self.names
+
+
+class WindowStateStore:
+    """마지막 창 위치/크기 (Qt saveGeometry 바이트를 base64 로 저장). 읽기/쓰기에 실패하면 조용히 무시한다."""
+
+    def __init__(self, path: Path = WINDOW_FILE):
+        self.path = path
+
+    def load(self) -> bytes | None:
+        try:
+            return base64.b64decode(json.loads(self.path.read_text(encoding="utf-8"))["geometry"])
+        except (OSError, ValueError, KeyError, TypeError):
+            return None
+
+    def save(self, geometry: bytes) -> None:
+        try:
+            self.path.write_text(json.dumps({"geometry": base64.b64encode(geometry).decode("ascii")}), encoding="utf-8")
+        except OSError:
+            pass

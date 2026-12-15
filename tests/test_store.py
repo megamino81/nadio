@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from nadio.models import Channel
-from nadio.store import FavoritesStore, load_channels, parse_channels
+from nadio.store import FavoritesStore, WindowStateStore, load_channels, parse_channels
 from nadio.config import URLS_FILE
 
 
@@ -71,3 +71,24 @@ class FavoritesStoreTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WindowStateStoreTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.path = Path(self.tmp.name) / "window.json"
+
+    def test_round_trip(self):
+        WindowStateStore(self.path).save(b"\x01\x02geometry")
+        self.assertEqual(WindowStateStore(self.path).load(), b"\x01\x02geometry")
+
+    def test_missing_or_broken_file_is_none(self):
+        self.assertIsNone(WindowStateStore(self.path).load())
+        self.path.write_text("not json", encoding="utf-8")
+        self.assertIsNone(WindowStateStore(self.path).load())
+        self.path.write_text('{"geometry": 3}', encoding="utf-8")
+        self.assertIsNone(WindowStateStore(self.path).load())
+
+    def test_unwritable_path_is_ignored(self):
+        WindowStateStore(Path(self.tmp.name) / "no" / "dir" / "window.json").save(b"x")

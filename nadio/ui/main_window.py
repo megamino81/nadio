@@ -22,18 +22,22 @@ HEADERS = {TAB_LIVE: "모든 채널", TAB_FAVORITES: "즐겨찾기"}  # 편성 �
 
 class MainWindow(QWidget):
     def __init__(self, channels: list[Channel], favorites: FavoritesStore, http,
-                 player: PlayerService, programs: ProgramService):
+                 player: PlayerService, programs: ProgramService, window_state=None):
         super().__init__()
         self.channels = channels
         self.favorites = favorites
         self.player = player
         self.programs = programs
+        self.window_state = window_state  # WindowStateStore | None (None 이면 위치를 기억하지 않는다)
         self.close_to_tray = False  # True 면 창을 닫아도 숨기기만 하고 재생을 이어간다 (트레이가 있을 때)
         self.tray = None  # TrayController (app.py 가 연결)
 
         self.setWindowTitle("Nadio")
         self.setWindowIcon(app_icon())
         self.resize(460, 860)
+        geometry = window_state.load() if window_state else None
+        if geometry:
+            self.restoreGeometry(geometry)  # 화면 구성이 바뀌어 범위를 벗어나면 Qt 가 알아서 보정한다
         self.setAttribute(Qt.WA_StyledBackground, True)
         self.setStyleSheet(f"MainWindow{{background:{BG};}} QWidget{{color:white;}}")
 
@@ -80,7 +84,12 @@ class MainWindow(QWidget):
         self.programs.changed.connect(self._on_program_changed)
 
     # ---------- 창 닫기 / 종료 ----------
+    def save_state(self) -> None:
+        if self.window_state:
+            self.window_state.save(bytes(self.saveGeometry()))
+
     def closeEvent(self, event) -> None:
+        self.save_state()
         if self.close_to_tray:
             event.ignore()
             self.hide()
@@ -92,7 +101,11 @@ class MainWindow(QWidget):
 
     def quit_app(self) -> None:
         """트레이 메뉴의 '종료': 숨기기가 아니라 앱을 끝낸다."""
+        self.save_state()
         self.close_to_tray = False
+        if self.tray:
+            self.tray.tray.hide()  # 종료 후 빈 아이콘이 트레이에 남지 않게
+        self.player.shutdown()
         QApplication.quit()
 
     # ---------- 탭 ----------

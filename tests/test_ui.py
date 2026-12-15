@@ -11,7 +11,7 @@ from nadio.models import Channel
 from nadio.providers import provider_for
 from nadio.providers.kbs import ONAIR_API
 from nadio.models import Request
-from nadio.store import FavoritesStore
+from nadio.store import FavoritesStore, WindowStateStore
 from nadio.ui.main_window import TAB_FAVORITES, TAB_LIVE, TAB_SCHEDULE
 from tests.support import FakeHttp, fixture, png_bytes, qapp
 
@@ -143,3 +143,34 @@ class MainWindowTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WindowStateTest(unittest.TestCase):
+    def test_geometry_saved_on_close_and_restored(self):
+        app = qapp()
+        with tempfile.TemporaryDirectory() as tmp:
+            state = WindowStateStore(Path(tmp) / "window.json")
+            first = build_window(app, FakeHttp(), [], FavoritesStore(Path(tmp) / "fav.json"), window_state=state)
+            first.resize(500, 700)
+            first.show()
+            app.processEvents()
+            first.close()
+            self.assertIsNotNone(state.load())
+
+            second = build_window(app, FakeHttp(), [], FavoritesStore(Path(tmp) / "fav.json"), window_state=state)
+            self.addCleanup(second.close)
+            self.assertEqual((second.width(), second.height()), (500, 700))
+
+
+class QuitTest(unittest.TestCase):
+    def test_quit_app_stops_playback_and_hides_tray(self):
+        app = qapp()
+        with tempfile.TemporaryDirectory() as tmp:
+            w = build_window(app, FakeHttp(), [], FavoritesStore(Path(tmp) / "fav.json"), use_tray=True)
+            w.player._play_url = lambda url: None
+            w.player.current = PLAIN
+            w.show()
+            w.quit_app()
+            self.assertIsNone(w.player.current)
+            self.assertFalse(w.tray.tray.isVisible())
+            self.assertFalse(w.close_to_tray)

@@ -64,6 +64,14 @@ class PlayerService(QObject):
         else:
             self._start(self.current)
 
+    def shutdown(self) -> None:
+        """종료 직전 호출. 재생 중인 라이브 스트림 연결을 직접 끊어, 인터프리터 종료 중에
+        미디어 백엔드가 네트워크를 기다리며 멈추는 일을 막는다."""
+        self.current = None
+        self._player.stop()
+        self._player.setSource(QUrl())
+        self._player.setAudioOutput(None)
+
     # ---------- 내부 ----------
     def _start(self, channel: Channel) -> None:
         provider = provider_for(channel)
