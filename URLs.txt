@@ -1,0 +1,22 @@
+# 형식: 채널이름 줄 다음에 URL 줄.
+#   https://...  : 고정 스트림 URL
+#   kbs:<코드>   : KBS API로 재생 때마다 새 URL 발급 (21=1라디오 22=2라디오 23=3라디오 24=1FM 25=쿨FM 26=한민족방송)
+#   mbc:<코드>   : MBC API로 재생 때마다 새 URL 발급 (sfm=표준FM mfm=FM4U chm=채널M)
+EBS
+https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/chunklist.m3u8
+KBS 1라디오
+kbs:21
+KBS 2라디오
+kbs:22
+KBS 쿨FM
+kbs:25
+KBS 클래식FM
+kbs:24
+MBC 표준FM
+mbc:sfm
+MBC FM4U
+mbc:mfm
+Arirang Radio
+# 영상 스트림이라 오디오만 쓰도록 가장 낮은 화질(656kbps) 청크리스트 사용. 안 되면 아래 마스터 플레이리스트로 교체:
+# https://amdlive-ch01-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/chunklist_b656000_sleng.m3u8

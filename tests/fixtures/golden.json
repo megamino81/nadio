@@ -1,0 +1,214 @@
+{
+ "kbs_stream": "https://2fm-ad.gscdn.kbs.co.kr/2fm.m3u8?Policy=abc",
+ "mbc_stream": "https://minimw.imbc.com/dmfm/_definst_/mfm.stream/playlist.m3u8?_lsu_sa_=TOKEN",
+ "kbs_onair": [
+  "가비의 슈퍼라디오",
+  "https://programres.kbs.co.kr/r2026/gabi.jpg"
+ ],
+ "kbs_onair_empty": [
+  "",
+  ""
+ ],
+ "mbc_onair_fm4u": [
+  "두시의 데이트 안영미입니다",
+  "https://img.imbc.com/fm4u.jpg"
+ ],
+ "mbc_onair_stfm_1425": [
+  "손태진의 트로트라디오",
+  "https://img.imbc.com/hd.jpg"
+ ],
+ "mbc_onair_stfm_2330": [
+  "굿나잇 FM",
+  "https://img.imbc.com/night.jpg"
+ ],
+ "mbc_onair_stfm_sat": [
+  "손태진의 트로트라디오",
+  "https://img.imbc.com/a.jpg"
+ ],
+ "mbc_onair_none": [
+  "",
+  ""
+ ],
+ "mbc_onair_cham": [
+  "가요 1999 2부",
+  "https://img.imbc.com/c.jpg"
+ ],
+ "ebs_onair": [
+  "이승열의 세계 음악 기행(2부)",
+  "https://static.ebs.co.kr/images//public/courses/2024/02/ba3b.jpg"
+ ],
+ "ebs_onair_noimg": [
+  "라디오 캠페인",
+  ""
+ ],
+ "kbs_schedule": [
+  [
+   300,
+   "1R 5시뉴스",
+   "",
+   ""
+  ],
+  [
+   305,
+   "건강 365",
+   "https://program.kbs.co.kr/3radio/radio/health365",
+   ""
+  ],
+  [
+   1734,
+   "새벽 클래식",
+   "",
+   ""
+  ]
+ ],
+ "mbc_schedule_stfm_tue": [
+  [
+   0,
+   "낭만가요",
+   "",
+   ""
+  ],
+  [
+   860,
+   "손태진의 트로트라디오",
+   "https://m.imbc.com/radio/1",
+   ""
+  ],
+  [
+   1385,
+   "굿나잇 FM",
+   "",
+   ""
+  ]
+ ],
+ "mbc_schedule_stfm_sat": [
+  [
+   850,
+   "손태진의 트로트라디오",
+   "",
+   ""
+  ]
+ ],
+ "mbc_schedule_fm4u_tue": [
+  [
+   840,
+   "두시의 데이트 안영미입니다",
+   "https://www.imbc.com/broad/radio/fm4u/",
+   ""
+  ]
+ ],
+ "ebs_schedule": [
+  [
+   300,
+   "야사시이 초급 일본어",
+   "https://home.ebs.co.kr/easyjapan",
+   ""
+  ],
+  [
+   320,
+   "초급 중국어",
+   "",
+   ""
+  ],
+  [
+   1500,
+   "이승열의 세계 음악 기행(1부)(재)",
+   "https://home.ebs.co.kr/musictravel",
+   ""
+  ]
+ ],
+ "arirang_schedule": [
+  [
+   0,
+   "K-POP Mix. 120",
+   "",
+   "2025003R"
+  ],
+  [
+   840,
+   "HART ATTACK",
+   "",
+   "2024003R"
+  ],
+  [
+   955,
+   "ARIRANG NEWS",
+   "",
+   ""
+  ]
+ ],
+ "arirang_image": "https://img.arirang.com/sq.jpg",
+ "arirang_image_none": "",
+ "arirang_body": {
+  "address": "https://script.arirang.com/api/v1/bis/listScheduleV3.do",
+  "method": "POST",
+  "headers": {},
+  "body": {
+   "data": {
+    "dmParam": {
+     "chanId": "CH_R",
+     "broadYmd": "20261215",
+     "planNo": "1"
+    }
+   }
+  }
+ },
+ "current_index": {
+  "0": 0,
+  "59": 0,
+  "840": 1,
+  "899": 1,
+  "1000": 2,
+  "1439": 2
+ },
+ "urls": {
+  "kbs:25": [
+   "https://static.api.kbs.co.kr/mediafactory/v1/schedule/weekly?rtype=json&local_station_code=00&channel_code=25&program_planned_date_from=20261215&program_planned_date_to=20261215"
+  ],
+  "mbc:mfm": [
+   "https://miniapi.imbc.com/Schedule/schedulelist?rtype=json&sdate=20261215&edate=20261215"
+  ],
+  "https://ebsonair.ebs.co.kr/x.m3u8": [
+   "https://www.ebs.co.kr/schedule?channelCd=RADIO&date=20261215&onor=RADIO"
+  ],
+  "https://amdlive.akamaized.net/arirang_3ch/x.m3u8": [
+   "https://www.arirang.com/v1.0/open/external/proxy"
+  ],
+  "https://other.example/x.m3u8": [
+   null
+  ]
+ },
+ "resolver": {
+  "kbs:21": [
+   "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/21",
+   "kbs"
+  ],
+  "mbc:sfm": [
+   "https://sminiplay.imbc.com/aacplay.ashx?channel=sfm&agent=webapp",
+   "mbc"
+  ],
+  "https://x/y.m3u8": null
+ },
+ "palette": {
+  "KBS 쿨FM": [
+   "#3a5a9a",
+   "#a58ad6"
+  ],
+  "MBC FM4U": [
+   "#d6279a",
+   "#7a2fd6"
+  ],
+  "EBS": [
+   "#1d2a4a",
+   "#3b2f63"
+  ],
+  "Arirang Radio": [
+   "#c4282d",
+   "#e8793a"
+  ],
+  "기타": [
+   "#2b3550",
+   "#5a4a80"
+  ]
+ }
+}

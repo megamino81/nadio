@@ -1,0 +1,21 @@
+[
+ {
+  "program_planned_date": "20261215",
+  "schedules": [
+   {
+    "program_planned_start_time": "05050000",
+    "program_title": "건강 365",
+    "homepage_url": "https://program.kbs.co.kr/3radio/radio/health365"
+   },
+   {
+    "program_planned_start_time": "05000000",
+    "program_title": "1R 5시뉴스",
+    "homepage_url": null
+   },
+   {
+    "program_planned_start_time": "28540000",
+    "program_title": "새벽 클래식"
+   }
+  ]
+ }
+]

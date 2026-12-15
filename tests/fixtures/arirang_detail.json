@@ -1,0 +1,17 @@
+{
+ "program_id": 212,
+ "image": [
+  {
+   "type": "vertical",
+   "url": "https://img.arirang.com/v.jpg"
+  },
+  {
+   "type": "mobile",
+   "url": "https://img.arirang.com/m.jpg"
+  },
+  {
+   "type": "square",
+   "url": "https://img.arirang.com/sq.jpg"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "channel_code": "25",
+  "schedules": [
+   {
+    "program_title": "가비의 슈퍼라디오",
+    "image_w": "https://programres.kbs.co.kr/r2026/gabi.jpg",
+    "program_planned_start_time": "15000000"
+   }
+  ]
+ }
+]

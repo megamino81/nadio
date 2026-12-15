@@ -1,0 +1,36 @@
+{
+ "resultCode": {
+  "code": 200000
+ },
+ "responseBody": {
+  "dsSchWeek": [
+   {
+    "chanId": "CH_R",
+    "broadYmd": "20261215",
+    "broadHm": "1400",
+    "broadRun": 115,
+    "pgmCd": "2024003R",
+    "displayNm": "HART ATTACK",
+    "pgmOnm": null
+   },
+   {
+    "chanId": "CH_R",
+    "broadYmd": "20261215",
+    "broadHm": "0000",
+    "broadRun": 120,
+    "pgmCd": "2025003R",
+    "displayNm": "K-POP Mix. 120",
+    "pgmOnm": null
+   },
+   {
+    "chanId": "CH_R",
+    "broadYmd": "20261215",
+    "broadHm": "1555",
+    "broadRun": 5,
+    "pgmCd": "",
+    "displayNm": "ARIRANG NEWS",
+    "pgmOnm": null
+   }
+  ]
+ }
+}

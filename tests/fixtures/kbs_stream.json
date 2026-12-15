@@ -1,0 +1,13 @@
+{
+ "ret": 0,
+ "channel_item": [
+  {
+   "service_url": "https://2fm-ad.gscdn.kbs.co.kr/2fm.m3u8?Policy=abc",
+   "media_type": "radio"
+  },
+  {
+   "service_url": "https://bora/x.m3u8",
+   "media_type": "bora"
+  }
+ ]
+}
